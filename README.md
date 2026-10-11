@@ -196,13 +196,24 @@ We are deeply grateful to the editors for their careful handling of our manuscri
 
 If you use this dataset or code in your research, please cite our paper:
 
+**APA**
+
+```text
+Quan, Z., Liang, Z., Ma, M., Wei, J., Li, G., & Mao, J. (2026). From citation intent to knowledge contribution: Classifying what cited papers actually contribute. Journal of the Association for Information Science and Technology, 1–18. https://doi.org/10.1002/asi.70127
+```
+
+**BibTeX**
+
 ```bibtex
 @article{quan2026knowledge,
     title = {From Citation Intent to Knowledge Contribution: Classifying What Cited Papers Actually Contribute},
-    author = {Zhibang Quan and Zhentao Liang and Ming Ma and Jinyu Wei and Gang Li and Jin Mao},
+    author = {Quan, Zhibang and Liang, Zhentao and Ma, Ming and Wei, Jinyu and Li, Gang and Mao, Jin},
     journal = {Journal of the Association for Information Science and Technology},
     year = {2026},
-    publisher = {Wiley}
+    pages = {1--18},
+    publisher = {Wiley},
+    doi = {10.1002/asi.70127},
+    url = {https://doi.org/10.1002/asi.70127}
 }
 ```
 
