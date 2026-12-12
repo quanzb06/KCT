@@ -84,9 +84,11 @@ The annotation quality was rigorously assessed, with pairwise **Cohen's Kappa ra
 
 ### 📥 Data Availability
 
-To illustrate the data structure and annotation format, we provide **authentic gold-standard citation examples** in [`data/examples.csv`](data/examples.csv).
+To facilitate understanding of the data structure, annotation scheme, and knowledge contribution categories, we provide **authentic gold-standard citation examples** in [`data/examples.csv`](https://github.com/quanzb06/KCT/blob/main/data/examples.csv).
 
-The full annotated dataset supporting the findings of this study is available from the corresponding author upon reasonable request. For data access requests, please contact [quanzb@whu.edu.cn](mailto:quanzb@whu.edu.cn).
+To promote responsible data use and prevent potential misuse, the full gold-standard dataset is available upon reasonable request.
+
+For requests to access the gold-standard dataset or inquiries regarding further academic collaboration, please contact [quanzb@whu.edu.cn](mailto:quanzb@whu.edu.cn).
 
 ---
 
